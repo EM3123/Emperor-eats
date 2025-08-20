@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Emperor Eats - Culinary Kingdom</title>
+  <meta name="description" content="Emperor Eats: Your Culinary Kingdom Awaits! Explore Sacramento's best Asian restaurants by mood, with menus, dietary options, reviews, and links to Yelp & Google Maps." />
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+  <link rel="icon" href="https://lucide.dev/icon/crown.svg" />
+  <style>
+    html, body { min-height: 100%; }
+    .gradient-text {
+      background: linear-gradient(90deg, #fde047, #fbbf24, #f59e42);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      color: transparent;
+    }
+    .icon { display: inline-block; vertical-align: middle; }
+    .icon svg { width: 1.5em; height: 1.5em; }
+  </style>
+</head>
+<body class="bg-gradient-to-br from-purple-900 via-red-900 to-black min-h-screen flex flex-col items-center justify-center p-4">
+
+  <!-- Logo -->
+  <div class="flex flex-col items-center mb-8">
+    <div class="relative">
+      <div class="w-32 h-32 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-full flex items-center justify-center shadow-2xl border-4 border-yellow-300">
+        <!-- Emperor's head -->
+        <div class="relative">
+          <!-- Crown -->
+          <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 icon">
+            <!-- Crown Icon SVG -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-yellow-200" fill="currentColor" viewBox="0 0 24 24"><path d="M3 17l3.5-11 5.5 7 5.5-7L21 17H3zm0 2h18v2H3v-2z"/></svg>
+          </div>
+          <!-- Face -->
+          <div class="w-16 h-16 bg-orange-200 rounded-full relative border-2 border-yellow-400">
+            <!-- Eyes -->
+            <div class="absolute top-4 left-3 w-2 h-2 bg-black rounded-full"></div>
+            <div class="absolute top-4 right-3 w-2 h-2 bg-black rounded-full"></div>
+            <!-- Nose -->
+            <div class="absolute top-6 left-1/2 transform -translate-x-1/2 w-1 h-2 bg-orange-300 rounded-full"></div>
+            <!-- Mouth eating -->
+            <div class="absolute top-8 left-1/2 transform -translate-x-1/2 w-4 h-2 bg-red-400 rounded-full"></div>
+            <!-- Food in mouth -->
+            <div class="absolute top-7 right-4 w-3 h-3 bg-green-400 rounded-full border border-green-500"></div>
+            <div class="absolute top-8 right-2 w-2 h-2 bg-red-500 rounded-full"></div>
+          </div>
+          <!-- Toga -->
+          <div class="absolute -bottom-2 left-1/2 transform -translate-x-1/2 w-12 h-8 bg-white rounded-t-full border-2 border-yellow-400"></div>
+        </div>
+      </div>
+      <!-- Floating food particles -->
+      <div class="absolute -top-2 -right-2 w-4 h-4 bg-red-400 rounded-full animate-bounce"></div>
+      <div class="absolute -bottom-2 -left-2 w-3 h-3 bg-green-400 rounded-full animate-bounce delay-300"></div>
+    </div>
+    <h1 class="text-4xl font-bold mt-4 gradient-text drop-shadow-lg">
+      EMPEROR EATS
+    </h1>
+    <p class="text-yellow-600 font-medium tracking-wide">Your Culinary Kingdom Awaits</p>
+  </div>
+
+  <main class="w-full max-w-2xl mx-auto bg-white/10 rounded-3xl p-6 shadow-xl backdrop-blur-lg">
+    <section class="mb-10 text-center">
+      <h2 class="text-2xl font-bold text-white mb-2 drop-shadow-lg">What culinary experience does Your Imperial Majesty desire?</h2>
+      <p class="text-yellow-200 text-lg mb-5">Choose your adventure and we'll serve you the perfect feast</p>
+      <div class="flex flex-col md:flex-row gap-4 justify-center">
+        <!-- Experience 1 -->
+        <div class="flex-1 p-5 rounded-2xl bg-gradient-to-r from-red-500 to-orange-600 shadow-xl">
+          <div class="flex items-center gap-2 mb-2">
+            <!-- Flame SVG -->
+            <span class="icon"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="w-8 h-8 text-white" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.67 15.64A6 6 0 0 0 7 11.3a6 6 0 1 0 10.67 4.34Z"/><path d="M5.5 8.5A7 7 0 1 1 18.5 8.5c0 2.5-1.5 4.5-5 7-3.5-2.5-5-4.5-5-7Z" /></svg></span>
+            <span class="text-xl font-bold text-white">EXCITEMENT</span>
+          </div>
+          <p class="text-white/90 font-medium mb-1">Spicy Adventures Await</p>
+          <p class="text-white/80 mb-2 text-sm">Bold flavors, fiery spices, and culinary thrills</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-white/20 text-white text-xs px-2 py-1 rounded-full">Spicy Szechuan</span>
+            <span class="bg-white/20 text-white text-xs px-2 py-1 rounded-full">Korean BBQ</span>
+            <span class="bg-white/20 text-white text-xs px-2 py-1 rounded-full">Thai Curry</span>
+            <span class="bg-white/20 text-white text-xs px-2 py-1 rounded-full">Hot Pot</span>
+          </div>
+        </div>
+        <!-- Experience 2 -->
+        <div class="flex-1 p-5 rounded-2xl bg-gradient-to-r from-amber-500 to-yellow-600 shadow-xl">
+          <div class="flex items-center gap-2 mb-2">
+            <!-- Heart SVG -->
+            <span class="icon"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="w-8 h-8 text-white" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 21s-8-6.58-8-12A7.95 7.95 0 0 1 12 3a7.95 7.95 0 0 1 8 6c0 5.42-8 12-8 12Z"/></svg></span>
+            <span class="text-xl font-bold text-white">COMFORT</span>
+          </div>
+          <p class="text-white/90 font-medium mb-1">Warm & Soothing</p>
+          <p class="text-white/80 mb-2 text-sm">Broths, soups, and heartwarming classics</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-white/20 text-white text-xs px-2 py-1 rounded-full">Ramen</span>
+            <span class="bg-white/20 text-white text-xs px-2 py-1 rounded-full">Pho</span>
+            <span class="bg-white/20 text-white text-xs px-2 py-1 rounded-full">Dumpling Soup</span>
+            <span class="bg-white/20 text-white text-xs px-2 py-1 rounded-full">Congee</span>
+          </div>
+        </div>
+        <!-- Experience 3 -->
+        <div class="flex-1 p-5 rounded-2xl bg-gradient-to-r from-green-500 to-emerald-600 shadow-xl">
+          <div class="flex items-center gap-2 mb-2">
+            <!-- Leaf SVG -->
+            <span class="icon"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="w-8 h-8 text-white" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 12c0 5.523-4.477 10-10 10S2 17.523 2 12C2 5.373 12 2 12 2s10 3.373 10 10Z"/><path d="M12 2v20"/></svg></span>
+            <span class="text-xl font-bold text-white">FRESH</span>
+          </div>
+          <p class="text-white/90 font-medium mb-1">Light & Vibrant</p>
+          <p class="text-white/80 mb-2 text-sm">Crisp vegetables, light proteins, clean flavors</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-white/20 text-white text-xs px-2 py-1 rounded-full">Fresh Rolls</span>
+            <span class="bg-white/20 text-white text-xs px-2 py-1 rounded-full">Salads</span>
+            <span class="bg-white/20 text-white text-xs px-2 py-1 rounded-full">Sushi</span>
+            <span class="bg-white/20 text-white text-xs px-2 py-1 rounded-full">Poke Bowls</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dietary Preferences -->
+    <section class="mb-10">
+      <h3 class="text-2xl font-bold text-white mb-3">Dietary Preferences</h3>
+      <div class="flex flex-wrap gap-3">
+        <span class="bg-gradient-to-r from-yellow-400 to-yellow-600 text-black px-3 py-1 rounded-xl text-sm font-medium">Vegetarian</span>
+        <span class="bg-gradient-to-r from-yellow-400 to-yellow-600 text-black px-3 py-1 rounded-xl text-sm font-medium">Vegan</span>
+        <span class="bg-gradient-to-r from-yellow-400 to-yellow-600 text-black px-3 py-1 rounded-xl text-sm font-medium">Gluten-Free</span>
+        <span class="bg-gradient-to-r from-yellow-400 to-yellow-600 text-black px-3 py-1 rounded-xl text-sm font-medium">Dairy-Free</span>
+        <span class="bg-gradient-to-r from-yellow-400 to-yellow-600 text-black px-3 py-1 rounded-xl text-sm font-medium">Nut Allergies</span>
+        <span class="bg-gradient-to-r from-yellow-400 to-yellow-600 text-black px-3 py-1 rounded-xl text-sm font-medium">Spicy Sensitivity</span>
+        <span class="bg-gradient-to-r from-yellow-400 to-yellow-600 text-black px-3 py-1 rounded-xl text-sm font-medium">Halal</span>
+        <span class="bg-gradient-to-r from-yellow-400 to-yellow-600 text-black px-3 py-1 rounded-xl text-sm font-medium">Kosher</span>
+      </div>
+    </section>
+
+    <!-- Restaurant Cards -->
+    <section>
+      <h3 class="text-2xl font-bold text-white mb-4">Featured Sacramento Eats</h3>
+      <div class="grid gap-6">
+        <!-- Dumpling YO! -->
+        <div class="rounded-2xl bg-gradient-to-br from-red-600 to-yellow-400 shadow-lg p-6 text-white">
+          <div class="flex justify-between items-center mb-2">
+            <h4 class="text-xl font-bold">Dumpling YO!</h4>
+            <span class="text-yellow-200 font-bold">4.6/5 ⭐</span>
+          </div>
+          <p class="mb-2">Handcrafted dumplings, noodles, Asian street food in south Sac.</p>
+          <div class="flex items-center gap-2 mb-2">
+            <span class="icon"><svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-yellow-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v4.5"/></svg></span>
+            <span>1032 Florin Rd, Sacramento, CA 95831</span>
+          </div>
+          <div class="flex items-center gap-2 mb-2"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-yellow-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92V17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-.08a2 2 0 0 1 .47-1.32l8-9.14a2 2 0 0 1 3.06 0l8 9.14a2 2 0 0 1 .47 1.32Z"/></svg></span>
+            <span>(916) 376-7450</span>
+          </div>
+          <div class="mb-2 text-sm"><span class="font-bold">Hours:</span> Mon/Wed–Sun 11:00am–3pm, 4:30pm–8:30pm; Tue closed</div>
+          <div class="mb-2">
+            <span class="font-bold">Menu:</span>
+            <ul class="list-disc list-inside ml-4">
+              <li>Pork Soup Filled Dumplings (8 pcs) – $15.95</li>
+              <li>Shanghai Fried Noodles – $16.95</li>
+              <li>Wonton (12 pcs) – $13.95</li>
+              <li>Beef Roll (4 pcs) – $17.95</li>
+            </ul>
+          </div>
+          <div class="flex gap-4 mt-2">
+            <a href="https://www.yelp.com/search?find_desc=Dumpling+YO%21&find_loc=1032+Florin+Rd%2C+Sacramento%2C+CA+95831" target="_blank" class="underline text-pink-100 hover:text-pink-300">View on Yelp</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Dumpling+YO%21+1032+Florin+Rd%2C+Sacramento%2C+CA+95831" target="_blank" class="underline text-blue-100 hover:text-blue-300">Google Maps</a>
+          </div>
+          <div class="mt-4 text-sm text-yellow-900 bg-white/30 rounded-lg p-2">
+            <span class="font-bold">Reviews:</span><br>
+            <em>FoodLover23:</em> Best dumplings in Sacramento!<br>
+            <em>ImperialEater:</em> Amazing Shanghai noodles!
+          </div>
+        </div>
+
+        <!-- ABC Bakery -->
+        <div class="rounded-2xl bg-gradient-to-br from-yellow-500 to-pink-400 shadow-lg p-6 text-white">
+          <div class="flex justify-between items-center mb-2">
+            <h4 class="text-xl font-bold">ABC Bakery</h4>
+            <span class="text-yellow-100 font-bold">4.5/5 ⭐</span>
+          </div>
+          <p class="mb-2">South Sac favorite for dim‑sum buns & pastries.</p>
+          <div class="flex items-center gap-2 mb-2">
+            <span class="icon"><svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-yellow-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v4.5"/></svg></span>
+            <span>1309 Florin Rd Ste F, Sacramento, CA 95831</span>
+          </div>
+          <div class="flex items-center gap-2 mb-2"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-yellow-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92V17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-.08a2 2 0 0 1 .47-1.32l8-9.14a2 2 0 0 1 3.06 0l8 9.14a2 2 0 0 1 .47 1.32Z"/></svg></span>
+            <span>(916) 421-4259</span>
+          </div>
+          <div class="mb-2 text-sm"><span class="font-bold">Hours:</span> Tue–Sun 7:00am–4:00pm; Mon closed</div>
+          <div class="mb-2">
+            <span class="font-bold">Menu:</span>
+            <ul class="list-disc list-inside ml-4">
+              <li>Shrimp Dumpling (each) – $1.40</li>
+              <li>Pork Dumpling Sui-mai – $1.40</li>
+              <li>Shanghai Xiao‑Long Bao (weekends) – $1.00</li>
+              <li>Pork Potsticker – $1.50</li>
+              <li>BBQ Pork Bun – $2.20</li>
+            </ul>
+          </div>
+          <div class="flex gap-4 mt-2">
+            <a href="https://www.yelp.com/search?find_desc=ABC+Bakery&find_loc=1309+Florin+Rd+Ste+F%2C+Sacramento%2C+CA+95831" target="_blank" class="underline text-pink-100 hover:text-pink-300">View on Yelp</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=ABC+Bakery+1309+Florin+Rd+Ste+F%2C+Sacramento%2C+CA+95831" target="_blank" class="underline text-blue-100 hover:text-blue-300">Google Maps</a>
+          </div>
+          <div class="mt-4 text-sm text-yellow-900 bg-white/30 rounded-lg p-2">
+            <span class="font-bold">Reviews:</span><br>
+            <em>DimSumFan:</em> Authentic dim sum experience!<br>
+            <em>BakeryBest:</em> Fresh buns every morning!
+          </div>
+        </div>
+
+        <!-- Taichi (Coming Soon) -->
+        <div class="rounded-2xl bg-gradient-to-br from-emerald-400 to-gray-600 shadow-lg p-6 text-white opacity-80">
+          <div class="flex justify-between items-center mb-2">
+            <h4 class="text-xl font-bold">Taichi</h4>
+            <span class="text-white font-bold">Coming Soon</span>
+          </div>
+          <p class="mb-2">Exciting new restaurant coming soon!</p>
+          <div class="mb-2 text-sm"><span class="font-bold">Location:</span> Coming Soon to Sacramento</div>
+          <div class="mb-2 text-sm"><span class="font-bold">Menu:</span> <span class="italic">Menu coming soon!</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="text-center p-6 text-white/60 text-sm mt-10">
+    &copy; 2025 Emperor Eats. Sacramento restaurant data. <br>
+    <span class="text-white/40">Yelp and Google Maps links for user convenience. This is a sample static site.</span>
+  </footer>
+</body>
+</html>

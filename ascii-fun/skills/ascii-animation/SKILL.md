@@ -55,6 +55,8 @@ These come from traditional animation and the ASCII animation literature. Apply 
 
 ## 5. The pipeline
 
+For the full step-by-step process, with the evidence and the tests for each step, read `references/process.md`. The engine that implements it is `scripts/ascii_engine.py`, and `scripts/test_ascii_engine.py` checks it (15 tests). The older `scripts/render_scene.py` is a landscape demo, not the image engine.
+
 Every frame is a pure function of time `t`. That makes renders reproducible and lets you scrub to any moment.
 
 1. Build a grid of `cols x rows` cells (each cell holds a character and a colour, plus a background colour per row).

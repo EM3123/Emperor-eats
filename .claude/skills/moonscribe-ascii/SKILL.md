@@ -196,7 +196,21 @@ Include these rules when generating anything in this style:
 
 ---
 
-## 9. Checklist Before Shipping
+## 9. Reference Shaders
+
+`references/shaders.glsl` holds a WebGL2 (GLSL ES 3.00) reference for the pipeline above. It covers:
+- the atlas contract: a 16 x 8 glyph atlas, NEAREST sampling, and the row layout for each material
+- shared helpers: hash and value noise, fbm, glyph lookup, cloud shadows, and fog-of-war visibility
+- pass 1: instanced normal-mapped glyph engine, with point lights, chainmail specular, and emissive bypass of fog
+- pass 2: wind-bent grass and hair, with trample and velocity drag
+- pass 3: water with reflection, moon parallax, isometric oval ripples, and submerged tint
+- pass 4: diagonal rain, splash glyphs, selective bloom from the emissive buffer, and filmic rolloff
+
+Read the file before writing a renderer. Treat it as a starting point. It has not been compiled or run in this repo, so check it in a real WebGL2 context before relying on it.
+
+---
+
+## 10. Checklist Before Shipping
 
 - [ ] Each material uses its own glyph vocabulary and grid density.
 - [ ] Lighting varies per cell (no flat colour anywhere).
